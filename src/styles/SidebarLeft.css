@@ -1,0 +1,20 @@
+.simplebar-scrollbar::before {
+  background: #3b82f6; /* Màu thanh kéo: xanh lam */
+  border-radius: 4px;
+}
+
+.simplebar-track.simplebar-vertical {
+  width: 6px; /* Độ rộng thanh cuộn: 6px */
+}
+
+.simplebar-track.simplebar-vertical .simplebar-scrollbar::before {
+  background: #3b82f6; /* Đảm bảo màu đồng nhất */
+}
+
+.simplebar-track.simplebar-vertical .simplebar-scrollbar:hover::before {
+  background: #60a5fa; /* Màu khi hover: xanh lam nhạt */
+}
+
+.simplebar-content-wrapper {
+  overflow: auto; /* Đảm bảo nội dung có thể cuộn */
+}
