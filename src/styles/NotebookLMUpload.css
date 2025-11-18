@@ -1,0 +1,37 @@
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #1f1f1f;
+  border-radius: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 4px;
+  border: 2px solid #1f1f1f;
+  transition: all 0.2s ease;
+  box-shadow: 0 0 8px rgba(139, 92, 246, 0.3);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+  border-color: #2a2a2a;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:active {
+  background: #8b5cf6;
+}
+
+/* Hiệu ứng drag & drop phát sáng */
+.border-blue-500.bg-blue-500\/10 {
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.8; }
+}

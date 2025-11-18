@@ -1,0 +1,21 @@
+.simplebar-scrollbar::before {
+  background: #4b5563; 
+  border-radius: 10px;
+}
+
+.simplebar-track.simplebar-vertical {
+  width: 10px; 
+
+ 
+}
+.simplebar-track.simplebar-vertical .simplebar-scrollbar::before {
+  background: #4b5563;
+}
+
+.simplebar-track.simplebar-vertical .simplebar-scrollbar:hover::before {
+  background: #6b7280; 
+}
+
+.simplebar-content-wrapper {
+  overflow: auto; 
+}
